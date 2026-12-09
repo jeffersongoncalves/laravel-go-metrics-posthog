@@ -2,6 +2,10 @@
 
 # Laravel Go Metrics PostHog
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-metrics-posthog?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-metrics-posthog/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-metrics-posthog/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-metrics-posthog/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-metrics-posthog?style=flat-square)](LICENSE.md)
+
 [PostHog](https://posthog.com) web analytics for [Laravel for Go](https://go.laravel.com), through HogQL: visitors, visits, pageviews, bounce rate, visit duration, daily timeseries, breakdowns by any event property and realtime visitors. Same shape as the other metrics modules. Only `$pageview` events count as traffic.
 
 The credentials are stored in the database with [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), in the same rows as the PHP package (group `metrics-posthog`, personal API key encrypted with your `APP_KEY`).
